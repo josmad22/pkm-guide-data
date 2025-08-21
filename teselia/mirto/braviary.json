@@ -1,0 +1,42 @@
+{
+  "id": "braviary",
+  "name": "Braviary",
+  "image": "/placeholder.svg?height=80&width=80",
+  "initialMove": "TRUCO",
+  "tricks": [
+    {
+      "detail": "A BOCAJARRO → Usa Truco para recuperar Pañuelo Elección, luego Puño Trueno para eliminar y observa el siguiente movimiento👇🏻",
+      "variant": [
+        {
+          "detail": "Si entra Sandslash → Usa Puño Trueno para eliminar, Chandelure usa Truco para bloquear Terremoto, Cloyster +6 / Todo con Carámbano",
+          "variant": []
+        },
+        {
+          "detail": "Si entra Lucario → Cambia a Chandelure (si usa Sacrificio), Truco para intercambiar objeto, Scrafty +2 / Puño Drenaje para eliminar Sandslash",
+          "variant": []
+        },
+        {
+          "detail": "Si entra Manectric → Cambia a Chandelure y usa Truco para bloquear Rayo, Excadrill coloca Trampa Rocas +4+2",
+          "variant": []
+        }
+      ]
+    },
+    {
+      "detail": "LUCARIO → Cambia a Chandelure para analizar el movimiento",
+      "variant": [
+        {
+          "detail": "Patada Salto Alta → Usa Truco hasta que se debilite por sí mismo, entra Vaporeon, usa Truco para bloquear Hidrobomba, Poder Oculto para debilitarlo, entra Metagross y usa Truco para bloquear Sandslash, Cloyster +6",
+          "variant": []
+        },
+        {
+          "detail": "Sacrificio → Usa Truco para intercambiar objeto, Scrafty +2 / Puño Drenaje para eliminar Sandslash",
+          "variant": []
+        }
+      ]
+    },    
+    {
+      "detail": "SANDSLASH → Cloyster +6 / Todo con Carámbano",
+      "variant": []
+    }
+  ]
+}

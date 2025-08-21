@@ -1,0 +1,12 @@
+{
+  "id": "haxorus",
+  "name": "Haxorus",
+  "image": "/placeholder.svg?height=80&width=80",
+  "initialMove": "Cambia a Chandelure",
+  "tricks": [
+    {
+      "detail": "usa Truco para bloquear Cola Agua, Cloyster +4",
+      "variant": []
+    }
+  ]
+}
